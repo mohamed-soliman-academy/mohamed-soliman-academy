@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mohamed Soliman Academy — تعلّم البرمجة مجانًا من الصفر.">
+  <title>Mohamed Soliman Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span> المعرفة حق للجميع — كل المحتوى التعليمي مجاني</div>
+  <header class="header">
+    <a class="brand" href="#" aria-label="Mohamed Soliman Academy">
+      <span class="brand-icon">&lt;/&gt;</span>
+      <span class="brand-name">Mohamed Soliman <b>Academy</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="#paths">مسارات التعلم</a>
+      <a href="#about">عن الأكاديمية</a>
+      <a href="#projects">التطبيق العملي</a>
+      <a href="#faq">الأسئلة الشائعة</a>
+    </nav>
+    <button class="header-btn" id="authOpen" type="button">حسابي <span>↗</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR JOURNEY STARTS HERE</div>
+        <h1>حوّل فضولك<br>إلى <span class="gradient-text">مهارة.</span></h1>
+        <p class="hero-lead">اتعلم البرمجة خطوة بخطوة، وابنِ مشروعات حقيقية، وابدأ رحلتك في عالم التكنولوجيا — مجانًا.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#paths">اكتشف مسارات التعلم <span>←</span></a>
+          <a class="text-btn" href="#about"><span class="play">▶</span> اكتشف الأكاديمية</a>
+        </div>
+        <div class="hero-note"><span class="note-check">✓</span> مناسب للمبتدئين · تعلّم بالسرعة التي تناسبك</div>
+      </div>
+      <div class="hero-visual" aria-label="بطاقة برمجية توضيحية">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-card">
+          <div class="code-top"><div class="window-dots"><i></i><i></i><i></i></div><span>hello_world.js</span><span class="code-status">● LIVE</span></div>
+          <div class="code-content" dir="ltr">
+            <div><span class="ln">01</span><span class="purple">const</span> <span class="blue">dream</span> = <span class="green">"developer"</span>;</div>
+            <div><span class="ln">02</span></div>
+            <div><span class="ln">03</span><span class="purple">function</span> <span class="yellow">startJourney</span>() {</div>
+            <div><span class="ln">04</span>&nbsp;&nbsp;<span class="purple">return</span> <span class="green">"Let's build!"</span>;</div>
+            <div><span class="ln">05</span>}</div>
+            <div><span class="ln">06</span></div>
+            <div><span class="ln">07</span><span class="blue">console</span>.log(startJourney());<span class="cursor"></span></div>
+          </div>
+          <div class="code-bottom"><span>✓ No experience needed</span><span>UTF-8</span></div>
+        </div>
+        <div class="float-tag tag-top"><span class="tag-symbol">✦</span><span><b>ابدأ من الصفر</b><small>خطوة بخطوة</small></span></div>
+        <div class="float-tag tag-bottom"><span class="tag-symbol purple-bg">⌘</span><span><b>تعلّم بالتطبيق</b><small>مشروعات عملية</small></span></div>
+        <div class="hero-glow"></div>
+      </div>
+      <div class="hero-bottom"><span>01 / LEARN</span><span class="scroll-line"></span><span>SCROLL TO EXPLORE</span></div>
+    </section>
+
+    <section class="stats">
+      <div><strong>100%</strong><span>محتوى مجاني</span></div>
+      <div><strong>من الصفر</strong><span>مسارات واضحة للمبتدئين</span></div>
+      <div><strong>عملي</strong><span>تعلّم من خلال المشروعات</span></div>
+      <div><strong>بخطوتك</strong><span>اتعلم في أي وقت</span></div>
+    </section>
+
+    <section class="section paths-section" id="paths">
+      <div class="section-heading">
+        <div><div class="eyebrow">LEARNING PATHS</div><h2>اختار <span class="gradient-text">طريقك.</span></h2></div>
+        <p>ابدأ بالأساسيات، وبعدها اختار المجال اللي تحب تتعمق فيه. كل مسار هيتقسم لدروس مرتبة ومشروعات تطبيقية.</p>
+      </div>
+      <div class="path-grid">
+        <article class="path-card featured">
+          <div class="card-topline"><span class="level">01 · BEGINNER</span><span class="card-arrow">↗</span></div>
+          <div class="path-icon html-icon">5</div>
+          <h3>تطوير الويب</h3>
+          <p>اتعلم تبني صفحات ومواقع ويب من أول سطر كود.</p>
+          <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <a href="#coming" class="card-link">استكشف المسار <span>←</span></a>
+        </article>
+        <article class="path-card">
+          <div class="card-topline"><span class="level">02 · BEGINNER</span><span class="card-arrow">↗</span></div>
+          <div class="path-icon python-icon">Py</div>
+          <h3>لغة Python</h3>
+          <p>ابدأ البرمجة بلغة مرنة وسهلة، وتعلم حل المشكلات.</p>
+          <div class="tech-tags"><span>Basics</span><span>Logic</span><span>Projects</span></div>
+          <a href="#coming" class="card-link">استكشف المسار <span>←</span></a>
+        </article>
+        <article class="path-card">
+          <div class="card-topline"><span class="level">03 · FOUNDATION</span><span class="card-arrow">↗</span></div>
+          <div class="path-icon logic-icon">{ }</div>
+          <h3>أساسيات البرمجة</h3>
+          <p>افهم التفكير المنطقي والخوارزميات قبل التخصص.</p>
+          <div class="tech-tags"><span>Logic</span><span>Algorithms</span><span>Problem Solving</span></div>
+          <a href="#coming" class="card-link">استكشف المسار <span>←</span></a>
+        </article>
+      </div>
+      <div class="coming-note" id="coming"><span>✦</span> المسارات دي هيكل مبدئي — الكورسات المنشورة من الإدارة هتظهر هنا.</div>
+      <div id="liveCourses" class="path-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="feature-section" id="about">
+      <div class="feature-art">
+        <div class="terminal">
+          <div class="terminal-head"><span></span><span></span><span></span><b>terminal</b></div>
+          <div class="terminal-body" dir="ltr">
+            <p><i>$</i> learn --step 1</p>
+            <p class="term-muted">Loading your future...</p>
+            <p class="term-success">✓ Foundations ready</p>
+            <p><i>$</i> build --project</p>
+            <p class="term-success">✓ Project created</p>
+            <p><i>$</i> keep_learning<span class="blink">_</span></p>
+          </div>
+        </div>
+        <div class="art-sticker">BUILD<br><b>YOUR</b><br>FUTURE<span>✦</span></div>
+      </div>
+      <div class="feature-copy">
+        <div class="eyebrow">WHY THIS ACADEMY</div>
+        <h2>مش مجرد فيديوهات.<br><span class="gradient-text">دي رحلة تعلّم.</span></h2>
+        <p>الفكرة إنك تفهم وتطبّق، مش تحفظ أكواد وخلاص. هنرتب المحتوى في مسارات واضحة، وكل مرحلة تساعدك تبني على اللي قبلها.</p>
+        <ul class="check-list">
+          <li><span>✓</span><div><b>شرح منظم</b><small>دروس مرتبة من الأساسيات للمستويات الأعلى.</small></div></li>
+          <li><span>✓</span><div><b>تطبيق عملي</b><small>تدريبات ومشروعات تساعدك تثبت اللي اتعلمته.</small></div></li>
+          <li><span>✓</span><div><b>مجاني للجميع</b><small>مفيش اشتراكات أو كورسات مدفوعة.</small></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="projects-section section" id="projects">
+      <div class="section-heading">
+        <div><div class="eyebrow">LEARN BY BUILDING</div><h2>اتعلمها… <span class="gradient-text">وابنيها.</span></h2></div>
+        <p>التطبيق هو اللي بيحوّل المعلومة لمهارة. قسم المشروعات هيجمع أفكار عملية تناسب كل مستوى.</p>
+      </div>
+      <div class="project-grid">
+        <div class="project-card"><span class="project-no">PROJECT / 001</span><div class="project-visual mini-browser"><div class="browser-bar"><i></i><i></i><i></i></div><div class="browser-content"><b></b><i></i><i></i><span></span></div></div><h3>صفحتك الأولى</h3><p>أول صفحة ويب باستخدام HTML وCSS.</p><span class="project-level">مبتدئ</span></div>
+        <div class="project-card"><span class="project-no">PROJECT / 002</span><div class="project-visual mini-code"><span>const</span> ideas = [<b>"create"</b>, <b>"learn"</b>];<br><i>ideas.forEach(build);</i></div><h3>تطبيق تفاعلي</h3><p>أضف التفاعل والحركة باستخدام JavaScript.</p><span class="project-level">مبتدئ — متوسط</span></div>
+        <div class="project-card"><span class="project-no">PROJECT / 003</span><div class="project-visual mini-python"><b>Py</b><span>print("Hello!")</span></div><h3>أول برنامج Python</h3><p>اكتب برنامجك الأول وافهم طريقة تشغيله.</p><span class="project-level">مبتدئ</span></div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="cta-orb"></div>
+      <div class="eyebrow">READY WHEN YOU ARE</div>
+      <h2>أول خطوة في رحلتك<br>ممكن تبدأ <span class="gradient-text">النهارده.</span></h2>
+      <p>اختار مسار، افتح أول درس، وابدأ بالتدريج.</p>
+      <a class="primary-btn" href="#paths">ابدأ رحلتك <span>←</span></a>
+    </section>
+
+    <section class="faq-section section" id="faq">
+      <div class="section-heading"><div><div class="eyebrow">FAQ</div><h2>أسئلة <span class="gradient-text">شائعة.</span></h2></div></div>
+      <div class="faq-list">
+        <details><summary>هل الأكاديمية مجانية؟ <span>＋</span></summary><p>نعم، هدف الأكاديمية إن المحتوى التعليمي يكون مجانيًا للطلاب، بدون اشتراكات أو كورسات مدفوعة.</p></details>
+        <details><summary>هل أحتاج خبرة سابقة في البرمجة؟ <span>＋</span></summary><p>لا. المسارات مصممة لتبدأ من الأساسيات، مع التدرج في مستوى الدروس.</p></details>
+        <details><summary>هل أقدر أتابع من الموبايل؟ <span>＋</span></summary><p>التصميم متجاوب مع الموبايل والتابلت والكمبيوتر.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#"><span class="brand-icon">&lt;/&gt;</span><span class="brand-name">Mohamed Soliman <b>Academy</b></span></a>
+    <p>تعلّم. جرّب. ابنِ شيئًا جديدًا.</p>
+    <span class="copyright">© 2026 Mohamed Soliman Academy</span>
+  </footer>
+  <div class="msa-modal" id="authModal" hidden>
+    <div class="msa-modal-card" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+      <button class="msa-close" id="authClose" aria-label="إغلاق">×</button>
+      <div class="eyebrow">STUDENT ACCOUNT</div><h2 id="authTitle">حساب الأكاديمية</h2>
+      <p id="authMessage">سجّل الدخول لمتابعة تعلمك، أو أنشئ حسابًا جديدًا مجانًا.</p>
+      <form id="authForm">
+        <label>الاسم (للحساب الجديد)<input id="authName" autocomplete="name" placeholder="اسمك" /></label>
+        <label>البريد الإلكتروني<input id="authEmail" type="email" required autocomplete="email" placeholder="name@example.com" /></label>
+        <label>كلمة المرور<input id="authPassword" type="password" required minlength="6" autocomplete="current-password" placeholder="6 أحرف على الأقل" /></label>
+        <button class="primary-btn" id="authSubmit" type="submit">تسجيل الدخول</button>
+      </form>
+      <button class="msa-switch" id="authSwitch" type="button">ليس لديك حساب؟ أنشئ حسابًا</button>
+      <button class="msa-switch" id="authLogout" type="button" hidden>تسجيل الخروج</button>
+      <a class="msa-admin-link" href="admin.html">لوحة الإدارة</a>
+    </div>
+  </div>
+  <style>
+    .msa-modal[hidden]{display:none}.msa-modal{position:fixed;inset:0;z-index:9999;background:#07101ddd;display:grid;place-items:center;padding:18px}.msa-modal-card{position:relative;width:min(100%,460px);background:#101c2c;color:#fff;border:1px solid #ffffff22;border-radius:22px;padding:30px;box-shadow:0 24px 80px #0008}.msa-modal-card h2{margin:8px 0}.msa-modal-card p{color:#b7c2d1;line-height:1.8}.msa-modal-card label{display:block;margin:14px 0;font-size:14px}.msa-modal-card input{display:block;width:100%;margin-top:7px;padding:12px;border:1px solid #ffffff2a;border-radius:10px;background:#0b1523;color:white;font:inherit}.msa-modal-card .primary-btn{width:100%;justify-content:center;border:0;cursor:pointer;font:inherit;margin-top:8px}.msa-close{position:absolute;left:16px;top:12px;background:none;border:0;color:white;font-size:28px;cursor:pointer}.msa-switch,.msa-admin-link{display:block;margin:14px auto 0;color:#a9c7ff;background:none;border:0;cursor:pointer;text-align:center}.msa-admin-link{text-decoration:underline}
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="supabase/supabase-client.js"></script>
+  <script src="app.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
