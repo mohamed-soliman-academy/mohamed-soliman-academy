@@ -177,4 +177,21 @@ body {
     background: #35101F;
     border-color: #704052;
   }
-} 
+} /* FINAL LIGHT BACKGROUND */
+html, body {
+  background: #FFFFFF !important;
+  color: #35101F !important;
+}
+
+section, main {
+  background-color: #FFFFFF !important;
+}
+
+.announcement {
+  background: #F8F5EF !important;
+  color: #5B1428 !important;
+}
+
+.nav {
+  background: #FFFFFF !important;
+}
